@@ -2,7 +2,7 @@
 
 QuickBites is a modern and user-friendly **Food Ordering Mobile Application** built with React Native. It allows users to browse restaurants, view menus, add items to cart, place orders, and manage profiles with a smooth mobile experience.
 
-## 🍔 Features
+##  Features
 
 * User Login & Signup Authentication
 * Browse Restaurants
@@ -15,7 +15,7 @@ QuickBites is a modern and user-friendly **Food Ordering Mobile Application** bu
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * React Native
 * JavaScript
@@ -26,7 +26,7 @@ QuickBites is a modern and user-friendly **Food Ordering Mobile Application** bu
 
 ---
 
-## 📂 Folder Structure
+##  Folder Structure
 
 ```bash
 src/
@@ -43,7 +43,7 @@ src/
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### 1. Clone Repository
 
@@ -71,7 +71,7 @@ npx react-native run-android
 
 ---
 
-## 📱 Screens
+##  Screens
 
 * Splash Screen
 * Login Screen
@@ -85,7 +85,7 @@ npx react-native run-android
 
 ---
 
-## 🎯 Future Improvements
+##  Future Improvements
 
 * Live Order Tracking
 * Coupon System
@@ -95,12 +95,12 @@ npx react-native run-android
 
 ---
 
-## 👨‍💻 Developer
+##  Developer
 
 Krish
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you like this project, star it on GitHub.
