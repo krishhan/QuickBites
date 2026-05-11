@@ -216,7 +216,7 @@ const styles = StyleSheet.create({
     fontSize: 20,
   },
   scrollContent: {
-    paddingTop: 110, // Avoid glass header
+    paddingTop: 110, 
   },
   searchContainer: {
     flexDirection: 'row',

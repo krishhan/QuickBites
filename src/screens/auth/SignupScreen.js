@@ -37,7 +37,7 @@ export default function SignupScreen({ navigation }) {
       return false;
     }
 
-    // Minimum 8 chars, 1 number
+    
     const passwordRegex = /^(?=.*[0-9]).{8,}$/;
     if (!passwordRegex.test(password)) {
       setError("Password must be at least 8 characters long and contain a number.");
@@ -53,10 +53,10 @@ export default function SignupScreen({ navigation }) {
     
     setLoading(true);
     try {
-      // Create Base Account
+      
       const userCredentials = await createUserWithEmailAndPassword(auth, email.trim(), password);
       
-      // Map User Data in Firestore DB securely
+      /
       await setDoc(doc(db, "users", userCredentials.user.uid), {
         name: name.trim(),
         email: email.trim(),
@@ -220,7 +220,7 @@ const styles = StyleSheet.create({
     width: 250,
     height: 250,
     borderRadius: 125,
-    backgroundColor: 'rgba(255, 152, 0, 0.15)', // Accent color
+    backgroundColor: 'rgba(255, 152, 0, 0.15)', 
   },
   bubbleLeft: {
     position: 'absolute',
@@ -229,7 +229,7 @@ const styles = StyleSheet.create({
     width: 300,
     height: 300,
     borderRadius: 150,
-    backgroundColor: 'rgba(229, 57, 53, 0.12)', // Primary
+    backgroundColor: 'rgba(229, 57, 53, 0.12)', 
   },
   glassContainer: {
     flex: 1,

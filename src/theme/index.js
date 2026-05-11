@@ -1,11 +1,11 @@
 export const colors = {
-  primary: '#E53935', // Premium Food App Red
+  primary: '#E53935', 
   primaryDark: '#B71C1C',
   secondaryContainer: '#2C2C2E',
   accent: '#FF9800',
-  background: '#121212', // Dark background
-  surface: '#1C1C1E',   // Dark surface
-  text: '#FFFFFF',      // Light text
+  background: '#121212', 
+  surface: '#1C1C1E',   
+  text: '#FFFFFF',      
   textSecondary: '#8E8E93',
   border: '#38383A',
   success: '#34C759',
@@ -51,7 +51,7 @@ export const shadows = {
     elevation: 5,
   },
   large: {
-    shadowColor: '#E53935', // Tinted shadow for primary buttons
+    shadowColor: '#E53935', 
     shadowOffset: { width: 0, height: 8 },
     shadowOpacity: 0.25,
     shadowRadius: 20,

@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 import { colors, sizes, radius, shadows } from '../../theme';
 
-// Dummy past orders
+
 const pastOrders = [
   {
     id: 'o1',

@@ -11,7 +11,7 @@ export default function SplashScreen() {
   const rotateAnim = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
-    // Dynamic bouncy entrance
+    
     Animated.parallel([
       Animated.timing(fadeAnim, {
         toValue: 1,
@@ -37,7 +37,7 @@ export default function SplashScreen() {
         useNativeDriver: true,
       })
     ]).start(() => {
-      // Endless pulse after entrance
+      
       Animated.loop(
         Animated.sequence([
           Animated.timing(pulseAnim, {
@@ -84,7 +84,7 @@ export default function SplashScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#1C1C1E', // Very dark apple-esque premium background
+    backgroundColor: '#1C1C1E', 
     justifyContent: 'center',
     alignItems: 'center',
   },
